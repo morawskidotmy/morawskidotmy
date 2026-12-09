@@ -29,7 +29,7 @@
 
 **gdansk weather rn**
 
-partly cloudy day (3.1C)
+cloudy day (-0.4C)
 
 **latest article**
 
@@ -57,4 +57,4 @@ if you find something i made useful consider donating:
 
 </div>
 
-<sub>last updated: 2026-12-08 17:39 UTC</sub>
+<sub>last updated: 2026-12-09 19:57 UTC</sub>
