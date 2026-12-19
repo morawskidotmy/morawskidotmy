@@ -20,7 +20,7 @@
 | site | up? |
 |------|-----|
 | morawski.my | :green_circle: |
-| red.morawski.my | :red_circle: |
+| red.morawski.my | :green_circle: |
 | bin.morawski.my | :green_circle: |
 | transfer.morawski.my | :green_circle: |
 
@@ -29,7 +29,7 @@
 
 **gdansk weather rn**
 
-cloudy day (5.3C)
+cloudy day (3.6C)
 
 **latest article**
 
@@ -57,4 +57,4 @@ if you find something i made useful consider donating:
 
 </div>
 
-<sub>last updated: 2026-12-18 11:58 UTC</sub>
+<sub>last updated: 2026-12-19 11:29 UTC</sub>
