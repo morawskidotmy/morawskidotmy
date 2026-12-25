@@ -29,7 +29,7 @@
 
 **gdansk weather rn**
 
-rainy day (4.3C)
+drizzly day (6.0C)
 
 **latest article**
 
@@ -53,8 +53,8 @@ if you find something i made useful consider donating:
 
 <div align="center">
 
-`Assembly` `C` `C++` `CMake` `CSS` `Dockerfile` `Go` `HTML` `Java` `JavaScript` `Kotlin` `M4` `Makefile` `Mojo` `NSIS` `Nix` `Objective-C++` `Perl` `Python` `Raku` `Rust` `Shell` `Svelte` `Swift` `TypeScript` `Xonsh`
+`CSS` `Dockerfile` `Go` `HTML` `JavaScript` `Makefile` `Python` `Shell` `Xonsh`
 
 </div>
 
-<sub>last updated: 2026-12-24 13:14 UTC</sub>
+<sub>last updated: 2026-12-25 13:03 UTC</sub>
